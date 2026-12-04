@@ -1,0 +1,16 @@
+{
+  "name": "smdiff-cli",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Diff two sitemap.xml files and report added and removed URLs.",
+  "author": "Ryan W.",
+  "license": "MIT",
+  "bin": {
+    "smdiff": "src/smdiff.ts"
+  },
+  "scripts": {
+    "check": "node --experimental-strip-types --check src/sitemap.ts && node --experimental-strip-types --check src/jsonl.ts && node --experimental-strip-types --check src/smdiff.ts",
+    "test": "node --experimental-strip-types --test tests/smdiff.test.ts"
+  }
+}
